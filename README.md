@@ -14,11 +14,11 @@ x install llm
 
 ## Code insight
 
-Total: **38,314** lines of code across **79** files in the top 5 languages.
+Total: **38,336** lines of code across **79** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 35,128 | 1,665 | 4,679 | 61 |
+| Python | 35,150 | 1,664 | 4,685 | 61 |
 | Yaml | 3,012 | 0 | 0 | 12 |
 | Toml | 89 | 1 | 8 | 3 |
 | Sh | 51 | 24 | 7 | 2 |
@@ -33,26 +33,26 @@ Total: **38,314** lines of code across **79** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.38` (2026-11-17)
-- **Last commit**: 2026-11-17
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 12,909 · **Forks**: 1,142 · **Open issues**: 1,028 · **Contributors**: 104
+- **Stars**: 12,934 · **Forks**: 1,144 · **Open issues**: 1,028 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 223 · **Open PRs**: 412 · **Closed issues**: 597 · **Open issues**: 431 · **Commits**: 1375
+- **Releases**: 77 · **Merged PRs**: 223 · **Open PRs**: 417 · **Closed issues**: 597 · **Open issues**: 431 · **Commits**: 1377
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 17 | 83 | 4 | 9 | 31 |
-| last60d | 2026-10-05 | 5 | 41 | 143 | 13 | 14 | 75 |
-| 90d | 2026-09-05 | 7 | 53 | 167 | 25 | 21 | 97 |
-| last180d | 2026-06-07 | 15 | 88 | 238 | 61 | 30 | 294 |
-| 360d | 2025-12-09 | 22 | 95 | 305 | 77 | 53 | 396 |
-| last720d | 2024-12-14 | 39 | 161 | 370 | 310 | 248 | 780 |
+| 30d | 2026-11-05 | 3 | 17 | 88 | 4 | 9 | 33 |
+| last60d | 2026-10-06 | 5 | 40 | 148 | 13 | 14 | 77 |
+| 90d | 2026-09-06 | 7 | 51 | 170 | 25 | 21 | 99 |
+| last180d | 2026-06-08 | 15 | 87 | 243 | 60 | 30 | 296 |
+| 360d | 2025-12-10 | 22 | 94 | 310 | 77 | 53 | 398 |
+| last720d | 2024-12-15 | 39 | 161 | 375 | 310 | 248 | 782 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for llm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:11:54Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:57:48Z._
