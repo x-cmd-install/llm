@@ -37,22 +37,22 @@ Total: **38,336** lines of code across **79** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,996 · **Forks**: 1,155 · **Open issues**: 1,030 · **Contributors**: 104
+- **Stars**: 13,001 · **Forks**: 1,156 · **Open issues**: 1,030 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 223 · **Open PRs**: 437 · **Closed issues**: 597 · **Open issues**: 433 · **Commits**: 1377
+- **Releases**: 77 · **Merged PRs**: 223 · **Open PRs**: 441 · **Closed issues**: 597 · **Open issues**: 433 · **Commits**: 1377
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 12 | 106 | 3 | 11 | 22 |
-| last60d | 2026-10-10 | 5 | 37 | 162 | 13 | 16 | 73 |
-| 90d | 2026-09-10 | 6 | 50 | 190 | 23 | 22 | 89 |
-| last180d | 2026-06-12 | 14 | 82 | 262 | 60 | 32 | 285 |
-| 360d | 2025-12-14 | 21 | 94 | 330 | 75 | 55 | 386 |
-| last720d | 2024-12-19 | 39 | 161 | 395 | 307 | 248 | 779 |
+| 30d | 2026-11-10 | 3 | 12 | 111 | 3 | 11 | 22 |
+| last60d | 2026-10-11 | 5 | 36 | 166 | 13 | 16 | 73 |
+| 90d | 2026-09-11 | 6 | 50 | 195 | 22 | 22 | 89 |
+| last180d | 2026-06-13 | 14 | 81 | 265 | 60 | 32 | 285 |
+| 360d | 2025-12-15 | 21 | 94 | 333 | 75 | 54 | 386 |
+| last720d | 2024-12-20 | 39 | 161 | 399 | 307 | 247 | 777 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for llm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:34:33Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:35:10Z._
